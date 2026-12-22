@@ -21,7 +21,7 @@
         <jackson-2-bom.version>2.21.8</jackson-2-bom.version>
         <jackson-bom.version>3.1.8</jackson-bom.version>
         <!-- navikt -->
-        <token-support.version>7.1.8</token-support.version>
+        <token-support.version>7.1.9</token-support.version>
         <bidrag-felles.version>2026.12.18.071936</bidrag-felles.version>
 
         <!-- other -->
