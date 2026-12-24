@@ -46,7 +46,7 @@
         <spring-cloud-starter.version>5.0.4</spring-cloud-starter.version>
         <springdoc-openapi-ui.version>3.2.0</springdoc-openapi-ui.version>
         <wiremock.version>3.13.2</wiremock.version>
-        <wiremock-spring-boot.version>4.4.3</wiremock-spring-boot.version>
+        <wiremock-spring-boot.version>4.4.5</wiremock-spring-boot.version>
         <shedlock.version>7.12.0</shedlock.version>
         <swagger.core.version>2.2.56</swagger.core.version>
         <testcontainers.version>1.21.4</testcontainers.version>
